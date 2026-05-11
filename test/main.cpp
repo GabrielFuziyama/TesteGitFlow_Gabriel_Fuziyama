@@ -17,8 +17,20 @@ void testarFatorial() {
     assert(excecaoLancada);
 }
 
+void testarPrimo() {
+    assert(!ehPrimo(-3));
+    assert(!ehPrimo(0));
+    assert(!ehPrimo(1));
+    assert(ehPrimo(2));
+    assert(ehPrimo(3));
+    assert(!ehPrimo(4));
+    assert(ehPrimo(13));
+    assert(!ehPrimo(21));
+}
+
 int main() {
     testarFatorial();
+    testarPrimo();
     std::cout << "Todos os testes passaram!" << std::endl;
     return 0;
 }
