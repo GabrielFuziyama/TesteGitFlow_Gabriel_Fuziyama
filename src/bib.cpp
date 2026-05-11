@@ -12,3 +12,16 @@ int calcularFatorial(int n) {
     }
     return resultado;
 }
+
+bool ehPrimo(int n) {
+    if (n < 2) {
+        return false;
+    }
+
+    for (int divisor = 2; divisor * divisor <= n; ++divisor) {
+        if (n % divisor == 0) {
+            return false;
+        }
+    }
+    return true;
+}
