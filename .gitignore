@@ -1,0 +1,14 @@
+# Binários gerados pelo Makefile
+/bin/*
+!/bin/.gitkeep
+
+# Compilações e saídas temporárias
+*.out
+*.log
+*.tmp
+
+# IDEs e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
